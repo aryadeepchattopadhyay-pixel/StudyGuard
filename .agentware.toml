@@ -1,0 +1,4 @@
+[project]
+name = "StudyGuard"
+track = "Research & Study"
+pitch = "An autonomous, sandboxed study-note and deadline organizer with code-enforced prompt-injection defense and an instant file-based kill switch."
